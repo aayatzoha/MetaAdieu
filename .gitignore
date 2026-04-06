@@ -1,0 +1,11 @@
+node_modules/
+.env
+
+# Secrets
+server/*.b64
+server/*.txt
+client/.env
+server/.env
+
+# Logs
+*.log
